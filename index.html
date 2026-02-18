@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geronimo | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <h2 class="logo">Geronimo.</h2>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div>
+        <h1>Hi, I'm <span>Geronimo</span></h1>
+        <p>Student & Junior Web Developer. This is my simple portfolio website.</p>
+        <div class="btn-group">
+          <a href="#projects" class="btn-primary">View Project</a>
+          <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <img src="1.jpeg" alt="profile" class="hero-img">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about reveal">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="card about-card">
+        <p>
+          Saya adalah siswa dari SMK yang memiliki minat besar dalam dunia Web Development,
+          UI/UX Design, dan pengembangan aplikasi berbasis database. Saya juga mempunyai
+          bakat dalam bidang seni yaitu sketch, BNW, dan Manga. Saya juga senang mempelajari
+          teknologi baru dan mengembangkan project kreatif dan inovatif, dan terkadang saya
+          juga suka menyalurkan ide lewat seni.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills reveal">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skills-grid">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">PHP</div>
+        <div class="card">MySQL</div>
+        <div class="card">Design Web</div>
+        <div class="card">Manga Art</div>
+        <div class="card">BNW Art</div>
+        <div class="card">Sketch Art</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects reveal">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="projects-grid">
+        <div class="card project-card">
+          <h3>Website Kuis Online</h3>
+          <p>PHP, HTML, CSS, JS + Database</p>
+        </div>
+
+        <div class="card project-card">
+          <h3>Company Profile</h3>
+          <p>PHP, HTML, CSS, JS + Database</p>
+        </div>
+
+        <div class="card project-card">
+          <h3>Website Ekskul</h3>
+          <p>PHP, HTML, CSS, JS + Database</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact reveal">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+        <div class="social-links">
+            <a href="https://wa.me/6285814005660" target="_blank" class="social wa">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+                <span>WhatsApp</span>
+            </a>
+
+            <a href="https://instagram.com/nimoinhere" target="_blank" class="social ig">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram">
+                <span>Instagram</span>
+            </a>
+        </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Geronimo | Portfolio</p>
+  </footer>
+
+</body>
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    for (let i = 0; i < reveals.length; i++) {
+      const windowHeight = window.innerHeight;
+      const revealTop = reveals[i].getBoundingClientRect().top;
+      const revealPoint = 100;
+
+      if (revealTop < windowHeight - revealPoint) {
+        reveals[i].classList.add('active');
+      }
+    }
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+</script>
+
+</html>
